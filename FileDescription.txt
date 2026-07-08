@@ -1,0 +1,48 @@
+Directory Structure
+===================
+
+dist/              Production build, ready for static hosting
+  index.html       Open this file in a browser to preview the built app
+  main.css         Bundled styles
+  main.js          Bundled application code
+
+src/               Source code for development and changes
+  App.tsx          Main application shell and demo role gate
+  main.tsx         Browser entry point
+  components/      Reusable React components
+  config/          Role and permission configuration
+  domain/          Demo business logic and derived data
+  hooks/           Shared React hooks
+  pages/           Top-level app screens
+  store/           Local Zustand stores
+
+scripts/           Build and development scripts
+package.json       Project scripts and dependencies
+DeploymentGuide.txt Static deployment notes
+
+Quick Start
+===========
+
+Option 1: Direct Use
+1. Open dist/index.html in a browser.
+2. Choose a demo role on the sign-in screen.
+
+Option 2: Development Mode
+1. Make sure Node.js is installed.
+2. Open a terminal in this project folder.
+3. Run: npm install
+4. Run: npm run dev
+5. Open the local URL printed in the terminal.
+
+Useful Commands
+===============
+
+npm run dev      Starts the local development server
+npm run build    Creates the production build in dist/
+
+Notes
+=====
+
+- The app is a client-only React + TypeScript demo.
+- Demo sign-in only changes the role used by local permission checks.
+- To modify the app, edit files in src/ and run npm run build again.
